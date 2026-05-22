@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mahamudul Hasan | CV</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+body{
+  background:#f0f0f0;
+  font-family:Segoe UI,sans-serif;
+  display:flex;
+  justify-content:center;
+  padding:30px;
+}
+.cv{
+  background:#fff;
+  width:100%;
+  max-width:900px;
+  padding:40px;
+  border-radius:12px;
+  box-shadow:0 15px 40px rgba(0,0,0,.2);
+  animation:fade 0.8s ease;
+}
+@keyframes fade{from{opacity:0; transform:translateY(20px);} to{opacity:1; transform:translateY(0);}}
+header{
+  display:flex;
+  align-items:center;
+  gap:25px;
+  border-bottom:3px solid #1da1f2;
+  padding-bottom:25px;
+}
+img.profile{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid #1da1f2;
+}
+h1{
+  font-size:2.3rem;
+  color:#222;
+}
+.badge{
+  color:#1da1f2;
+  font-size:1.3rem;
+  margin-left:6px;
+}
+.subtitle{
+  color:#555;
+  font-style:italic;
+  margin-top:4px;
+}
+
+.main{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  margin-top:35px;
+}
+h2{
+  font-size:1.1rem;
+  color:#222;
+  border-bottom:2px solid #1da1f2;
+  display:inline-block;
+  margin-bottom:12px;
+}
+p,li{
+  font-size:0.95rem;
+  color:#555;
+  line-height:1.6;
+}
+ul{list-style:none;padding:0}
+
+.contact p{
+  margin:8px 0;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.contact img.logo{
+  width:22px;
+  height:22px;
+  vertical-align:middle;
+}
+
+.progress-container{
+  background:#eee;
+  border-radius:8px;
+  margin-bottom:10px;
+  overflow:hidden;
+}
+.progress-bar{
+  height:14px;
+  border-radius:8px;
+  background:#1da1f2;
+  width:0;
+  text-align:right;
+  color:#fff;
+  font-size:0.8rem;
+  line-height:14px;
+  padding-right:5px;
+  transition: width 1.2s ease;
+}
+
+.skills li:hover{
+  color:#1da1f2;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+.highlight{
+  background:#fdf9e7;
+  border-left:4px solid #1da1f2;
+  padding:10px 15px;
+  margin-top:10px;
+  border-radius:4px;
+}
+
+@media(max-width:750px){
+  .main{grid-template-columns:1fr}
+  header{flex-direction:column; text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<div class="cv">
+<header>
+<img src="https://avatars.githubusercontent.com/u/128597477?v=4" class="profile">
+<div>
+<h1>Mahamudul Hasan <i class="fa-solid fa-circle-check badge"></i></h1>
+<p class="subtitle">Learner, Developer, Builder</p>
+</div>
+</header>
+
+<div class="main">
+
+<div>
+<h2>Profile</h2>
+<p>
+Dedicated Computer Science student skilled in programming, problem solving, and web development. Passionate about learning new technologies and applying knowledge to real-world projects.
+</p>
+
+<h2>Contact</h2>
+<div class="contact">
+<p><i class="fa fa-phone"></i> +8801881281038</p>
+<p><i class="fa fa-envelope"></i> hasaaan7370@gmail.com</p>
+<p><i class="fa-brands fa-github"></i> github.com/hasandot98</p>
+</div>
+
+<div>
+<h2>Education</h2>
+<p><strong>Premier University Chattogram</strong><br>B.Sc in CSE (Ongoing)</p>
+<p><strong>S. Alam Collegiate School & College</strong><br>Science – 2022</p>
+<p><strong>BGC Academy School & College</strong><br>Science – 2020</p>
+
+<h2>Skills</h2>
+<div>Competitive Programming</div>
+<div class="progress-container">
+  <div class="progress-bar" style="width:80%">80%</div>
+</div>
+<div>Web Development</div>
+<div class="progress-container">
+  <div class="progress-bar" style="width:85%">85%</div>
+</div>
+<div>Logical Reasoning</div>
+<div class="progress-container">
+  <div class="progress-bar" style="width:75%">75%</div>
+</div>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
+
